@@ -9,7 +9,7 @@ description = "Magic state cultivation with lattice-surgery escape: Stim simulat
 readme = "README.md"
 license = "BSD-3-Clause"
 requires-python = ">=3.11"
-authors = [{ name = "Haoran Liao" }, { name = "Michael Schutzman" }]
+authors = [{ name = "Haoran Liao" }]
 dependencies = [
   "matplotlib>=3.8",
   "numpy>=1.26",
