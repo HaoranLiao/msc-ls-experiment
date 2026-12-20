@@ -47,4 +47,4 @@ Tests marked `slow` run exhaustive sweeps; skip them with `pytest -m "not slow"`
 
 ## License
 
-Apache License 2.0.
+BSD 3-Clause License.
