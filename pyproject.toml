@@ -7,7 +7,7 @@ name = "msc-ls-experiment"
 version = "0.1.0"
 description = "Magic state cultivation with lattice-surgery escape: Stim simulation and Qiskit circuits for IBM hardware."
 readme = "README.md"
-license = "Apache-2.0"
+license = "BSD-3-Clause"
 requires-python = ">=3.11"
 authors = [{ name = "Haoran Liao" }, { name = "Michael Schutzman" }]
 dependencies = [
